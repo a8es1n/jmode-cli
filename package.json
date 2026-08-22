@@ -1,0 +1,15 @@
+{
+  "name": "jmode-cli",
+  "version": "0.1.0",
+  "description": "Strict JSON mode checker for line-delimited model output.",
+  "type": "module",
+  "bin": {
+    "jmode": "./src/jmode.ts"
+  },
+  "scripts": {
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "check": "node --experimental-strip-types --check src/jmode.ts && node --experimental-strip-types --check src/checker.ts"
+  },
+  "author": "a8es1n",
+  "license": "MIT"
+}
